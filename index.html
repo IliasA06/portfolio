@@ -1,0 +1,65 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Ilias Amine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        Ga naar de inhoud
+    </a>
+
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+                Ilias Amine
+            </a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav class="hidden peer-checked:block w-full md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row gap-1">
+                    <li><a href="index.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+                    <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a></li>
+                    <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project</a></li>
+                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
+                <img src="images/Images/Images/lucid-origin_maak_een_horizontale_afbeelding_waarop_je_een_serverruimte_te_zien_krijgt_met_ka-0.jpg" alt="Een serverruimte met rijen serverkasten in blauw licht" width="1344" height="768" class="w-full h-48 object-cover rounded-lg">
+                <h1 class="text-3xl md:text-4xl font-semibold tracking-tight">Over mij</h1>
+                <p class="max-w-2xl leading-relaxed">Nog in te vullen</p>
+                <p class="max-w-2xl leading-relaxed">Nog in te vullen</p>
+                <div class="flex">
+                    <a href="portfolio.html" class="inline-flex items-center gap-2 border rounded-lg px-4 py-2 font-semibold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        Bekijk portfolio
+                        <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </main>
+
+            <aside class="flex flex-col gap-4 border rounded-lg p-4">
+                <img src="images/Images/Images/eigen-foto.jpg" alt="Portretfoto van Ilias Amine" width="1200" height="800" class="object-cover rounded-full size-24">
+                <h2 class="text-xl font-semibold">Nog in te vullen</h2>
+                <p>Nog in te vullen</p>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
+            <p>&copy; 2026 Ilias Amine</p>
+            <p>AP Hogeschool</p>
+            <p>ilias.amine@student.ap.be</p>
+        </footer>
+
+    </div>
+</body>
+</html>

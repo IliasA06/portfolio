@@ -1,0 +1,96 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Ilias Amine</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        Ga naar de inhoud
+    </a>
+
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+                Ilias Amine
+            </a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav class="hidden peer-checked:block w-full md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row gap-1">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+                    <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a></li>
+                    <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
+                <h1 class="text-3xl md:text-4xl font-bold">Contact</h1>
+                <p>Heb je een vraag over een stage of een project? Velden met een <span class="font-semibold text-red-700">*</span> zijn verplicht.</p>
+
+                <form action="#" method="get" class="flex flex-col gap-4">
+                    <div class="max-w-md">
+                        <label for="naam" class="block font-bold">Naam <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <input type="text" id="naam" name="naam" autocomplete="name" required
+                               class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    </div>
+
+                    <div class="max-w-md">
+                        <label for="mail" class="block font-bold">E-mail <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <input type="email" id="mail" name="email" autocomplete="email" required
+                               aria-describedby="mail-hulp"
+                               class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        <p id="mail-hulp" class="mt-1 text-sm text-gray-700">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
+                    </div>
+
+                    <div>
+                        <label for="bericht" class="block font-bold">Bericht <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <textarea id="bericht" name="bericht" rows="6" required minlength="10"
+                                  aria-describedby="bericht-hulp"
+                                  class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
+                        <p id="bericht-hulp" class="mt-1 text-sm text-gray-700">Schrijf minstens tien tekens.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Je bericht is te kort. Schrijf minstens tien tekens.</p>
+                    </div>
+
+                    <div class="flex">
+                        <button type="submit"
+                                class="rounded-lg border border-gray-800 bg-white px-12 py-3 text-2xl font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                            Verstuur
+                        </button>
+                    </div>
+
+                    <p class="text-sm text-gray-700">Ik gebruik je gegevens enkel om je te antwoorden.</p>
+                </form>
+            </main>
+
+            <aside class="flex flex-col gap-4 border rounded-lg p-4">
+                <h2 class="text-xl font-bold">Gegevens</h2>
+                <p class="flex justify-between gap-4"><span class="font-bold">E-mail</span> <span>ilias.amine@student.ap.be</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">School</span> <span>AP Hogeschool</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Stad</span> <span>Mechelen 2800</span></p>
+
+                <h2 class="text-xl font-bold">Volg mij</h2>
+                <div class="grid grid-cols-3 gap-4">
+                    <img src="images/placeholder.png" alt="sociale media 1" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                    <img src="images/placeholder.png" alt="sociale media 2" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                    <img src="images/placeholder.png" alt="sociale media 3" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                </div>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
+            <p>&copy; 2026 Ilias Amine</p>
+            <p>ilias.amine@student.ap.be</p>
+        </footer>
+
+    </div>
+</body>
+</html>
