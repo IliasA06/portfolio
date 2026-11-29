@@ -1,9 +1,17 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Ilias Amine</title>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script defer src="js/contact-kaart.js"></script>
+    <script defer src="js/menu.js"></script>
 </head>
 <body>
     <a href="#inhoud"
@@ -20,11 +28,20 @@
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
-            <nav class="hidden peer-checked:block w-full md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row gap-1">
                     <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
-                    <li><a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a></li>
-                    <li><a href="project.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
+                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
                 </ul>
             </nav>
@@ -77,11 +94,14 @@
                 <p class="flex justify-between gap-4"><span class="font-bold">School</span> <span>AP Hogeschool</span></p>
                 <p class="flex justify-between gap-4"><span class="font-bold">Stad</span> <span>Mechelen 2800</span></p>
 
+                <h2 class="text-xl font-bold">Hier vind je me</h2>
+                <div id="kaart" class="relative z-0 h-64 rounded-lg"></div>
+
                 <h2 class="text-xl font-bold">Volg mij</h2>
                 <div class="grid grid-cols-3 gap-4">
-                    <img src="images/placeholder.png" alt="sociale media 1" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
-                    <img src="images/placeholder.png" alt="sociale media 2" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
-                    <img src="images/placeholder.png" alt="sociale media 3" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                    <img src="images/Images/Images/placeholder.png" alt="sociale media 1" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                    <img src="images/Images/Images/placeholder.png" alt="sociale media 2" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
+                    <img src="images/Images/Images/placeholder.png" alt="sociale media 3" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
                 </div>
             </aside>
         </div>

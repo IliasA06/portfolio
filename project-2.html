@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 | Ilias Amine</title>
+    <meta name="description" content="Project 2 van Ilias Amine. De nieuwste projecten komen weldra online.">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/menu.js"></script>
+</head>
+<body>
+    <a href="#inhoud"
+       class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        Ga naar de inhoud
+    </a>
+
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+                Ilias Amine
+            </a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row gap-1">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 group-hover:block group-focus-within:block">
+                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
+                            <li><a href="project-2.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
+                <h1 class="text-3xl md:text-4xl font-bold">Project 2</h1>
+                <img src="images/Images/Images/placeholder.png" alt="Voorbeeldafbeelding van het project" width="1200" height="800" class="w-full h-64 object-cover rounded-lg">
+                <p class="max-w-2xl">De nieuwste projecten komen weldra online.</p>
+                <p class="max-w-2xl">Nog in te vullen</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <img src="images/Images/Images/placeholder.png" alt="Eerste detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
+                    <img src="images/Images/Images/placeholder.png" alt="Tweede detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
+                    <img src="images/Images/Images/placeholder.png" alt="Derde detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
+                </div>
+            </main>
+
+            <aside class="flex flex-col gap-4 border rounded-lg p-4">
+                <img src="images/Images/Images/placeholder.png" alt="Voorbeeldafbeelding bij de projectinfo" width="1200" height="800" class="w-full h-40 object-cover rounded-lg">
+                <h2 class="text-xl font-bold">Projectinfo</h2>
+                <p class="flex justify-between gap-4"><span class="font-bold">Datum</span> <span>Nog in te vullen</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Vak</span> <span>Nog in te vullen</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Tools</span> <span>Nog in te vullen</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Duur</span> <span>Nog in te vullen</span></p>
+                <div class="flex">
+                    <a href="portfolio.html" class="border rounded-lg px-4 py-2 font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Terug naar portfolio</a>
+                </div>
+            </aside>
+        </div>
+
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
+            <p>&copy; 2026 Ilias Amine</p>
+            <p>ilias.amine@student.ap.be</p>
+        </footer>
+
+    </div>
+</body>
+</html>
