@@ -4,91 +4,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Ilias Amine</title>
-    <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Neem contact op met Ilias Amine, student systeem- en netwerkbeheer aan AP Hogeschool, voor een stage of een vraag.">
+    <link rel="canonical" href="https://ilias-amine.netlify.app/contact.html">
+    <meta property="og:title" content="Contact | Ilias Amine">
+    <meta property="og:description" content="Neem contact op met Ilias Amine, student systeem- en netwerkbeheer aan AP Hogeschool, voor een stage of een vraag.">
+    <meta property="og:url" content="https://ilias-amine.netlify.app/contact.html">
+    <meta property="og:image" content="https://ilias-amine.netlify.app/images/og-afbeelding.jpg">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
         integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
     <script defer src="js/contact-kaart.js"></script>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
-<body>
+<body class="bg-gray-300 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
     <a href="#inhoud"
        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
         Ga naar de inhoud
     </a>
 
-    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4 min-h-screen">
 
-        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
-            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4 dark:border-gray-700">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <img src="images/logo.svg" alt="Logo van Ilias Amine" width="64" height="64" class="size-10 rounded dark:bg-white">
                 Ilias Amine
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row gap-1">
-                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer dark:border-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto md:flex-1">
+                <ul class="flex flex-col md:flex-row md:items-center md:justify-end gap-1">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 group-hover:block group-focus-within:block">
-                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
-                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
-                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
-                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
-                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
-                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 dark:border-gray-700 dark:bg-gray-900 group-hover:block group-focus-within:block">
+                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
+                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                    <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 dark:bg-blue-900 dark:text-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 p-2 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <svg aria-hidden="true" class="size-6 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                <svg aria-hidden="true" class="hidden size-6 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+                <span class="sr-only">Wissel tussen licht en donker</span>
+            </button>
         </header>
 
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
+        <div class="flex-1 grid grid-cols-1 gap-4 md:grid-cols-3 md:items-start">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
                 <h1 class="text-3xl md:text-4xl font-bold">Contact</h1>
-                <p>Heb je een vraag over een stage of een project? Velden met een <span class="font-semibold text-red-700">*</span> zijn verplicht.</p>
+                <p>Heb je een vraag over een stage of een project? Velden met een <span class="font-semibold text-red-700 dark:text-red-400">*</span> zijn verplicht.</p>
 
-                <form action="#" method="get" class="flex flex-col gap-4">
+                <form name="contact" method="POST" data-netlify="true" class="flex flex-col gap-4">
                     <div class="max-w-md">
-                        <label for="naam" class="block font-bold">Naam <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="naam" class="block font-bold">Naam <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <input type="text" id="naam" name="naam" autocomplete="name" required
-                               class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                               class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 dark:border-gray-600 dark:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                     </div>
 
                     <div class="max-w-md">
-                        <label for="mail" class="block font-bold">E-mail <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="mail" class="block font-bold">E-mail <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <input type="email" id="mail" name="email" autocomplete="email" required
                                aria-describedby="mail-hulp"
-                               class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                        <p id="mail-hulp" class="mt-1 text-sm text-gray-700">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
+                               class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 dark:border-gray-600 dark:bg-gray-800 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        <p id="mail-hulp" class="mt-1 text-sm text-gray-700 dark:text-gray-300">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-400 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
                     </div>
 
                     <div>
-                        <label for="bericht" class="block font-bold">Bericht <span class="text-red-700" aria-hidden="true">*</span></label>
+                        <label for="bericht" class="block font-bold">Bericht <span class="text-red-700 dark:text-red-400" aria-hidden="true">*</span></label>
                         <textarea id="bericht" name="bericht" rows="6" required minlength="10"
                                   aria-describedby="bericht-hulp"
-                                  class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
-                        <p id="bericht-hulp" class="mt-1 text-sm text-gray-700">Schrijf minstens tien tekens.</p>
-                        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Je bericht is te kort. Schrijf minstens tien tekens.</p>
+                                  class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 dark:border-gray-600 dark:bg-gray-800 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
+                        <p id="bericht-hulp" class="mt-1 text-sm text-gray-700 dark:text-gray-300">Schrijf minstens tien tekens.</p>
+                        <p class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-400 peer-user-invalid:block">Je bericht is te kort. Schrijf minstens tien tekens.</p>
                     </div>
 
                     <div class="flex">
                         <button type="submit"
-                                class="rounded-lg border border-gray-800 bg-white px-12 py-3 text-2xl font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                                class="rounded-lg border border-gray-800 bg-white px-12 py-3 text-2xl font-bold hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-800 dark:hover:bg-gray-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
                             Verstuur
                         </button>
                     </div>
 
-                    <p class="text-sm text-gray-700">Ik gebruik je gegevens enkel om je te antwoorden.</p>
+                    <p class="text-sm text-gray-700 dark:text-gray-300">Ik gebruik je gegevens enkel om je te antwoorden.</p>
                 </form>
             </main>
 
-            <aside class="flex flex-col gap-4 border rounded-lg p-4">
+            <aside class="flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
                 <h2 class="text-xl font-bold">Gegevens</h2>
                 <p class="flex justify-between gap-4"><span class="font-bold">E-mail</span> <span>ilias.amine@student.ap.be</span></p>
                 <p class="flex justify-between gap-4"><span class="font-bold">School</span> <span>AP Hogeschool</span></p>
@@ -96,18 +114,12 @@
 
                 <h2 class="text-xl font-bold">Hier vind je me</h2>
                 <div id="kaart" class="relative z-0 h-64 rounded-lg"></div>
-
-                <h2 class="text-xl font-bold">Volg mij</h2>
-                <div class="grid grid-cols-3 gap-4">
-                    <img src="images/Images/Images/placeholder.png" alt="sociale media 1" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
-                    <img src="images/Images/Images/placeholder.png" alt="sociale media 2" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
-                    <img src="images/Images/Images/placeholder.png" alt="sociale media 3" width="1200" height="800" class="w-full aspect-square object-cover rounded-lg">
-                </div>
             </aside>
         </div>
 
-        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
-            <p>&copy; 2026 Ilias Amine</p>
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm dark:border-gray-700">
+            <p><small>&copy; <span data-jaar>2026</span> Ilias Amine</small></p>
+            <p>AP Hogeschool</p>
             <p>ilias.amine@student.ap.be</p>
         </footer>
 

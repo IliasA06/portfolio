@@ -4,70 +4,101 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Ilias Amine</title>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Een overzicht van de projecten van Ilias Amine, student systeem- en netwerkbeheer aan AP Hogeschool.">
+    <link rel="canonical" href="https://ilias-amine.netlify.app/portfolio.html">
+    <meta property="og:title" content="Portfolio | Ilias Amine">
+    <meta property="og:description" content="Een overzicht van de projecten van Ilias Amine, student systeem- en netwerkbeheer aan AP Hogeschool.">
+    <meta property="og:url" content="https://ilias-amine.netlify.app/portfolio.html">
+    <meta property="og:image" content="https://ilias-amine.netlify.app/images/og-afbeelding.jpg">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/portfolio.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
-<body>
+<body class="bg-gray-300 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
     <a href="#inhoud"
        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
         Ga naar de inhoud
     </a>
 
-    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4 min-h-screen">
 
-        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
-            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4 dark:border-gray-700">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <img src="images/logo.svg" alt="Logo van Ilias Amine" width="64" height="64" class="size-10 rounded dark:bg-white">
                 Ilias Amine
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row gap-1">
-                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer dark:border-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto md:flex-1">
+                <ul class="flex flex-col md:flex-row md:items-center md:justify-end gap-1">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 group-hover:block group-focus-within:block">
-                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
-                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
-                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
-                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
-                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
-                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 dark:bg-blue-900 dark:text-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 dark:border-gray-700 dark:bg-gray-900 group-hover:block group-focus-within:block">
+                            <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
+                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 p-2 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <svg aria-hidden="true" class="size-6 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                <svg aria-hidden="true" class="hidden size-6 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+                <span class="sr-only">Wissel tussen licht en donker</span>
+            </button>
         </header>
 
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
+        <div class="flex-1 grid grid-cols-1 gap-4 md:grid-cols-3 md:items-start">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
                 <h1 class="text-3xl md:text-4xl font-bold text-center">Mijn projecten</h1>
                 <p id="melding" role="status">Projecten laden…</p>
                 <section id="lijst" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+                <noscript>
+                    <ul class="list-disc pl-6">
+                        <li><a href="project-1.html" class="underline">Project 1</a></li>
+                        <li><a href="project-2.html" class="underline">Project 2</a></li>
+                        <li><a href="project-3.html" class="underline">Project 3</a></li>
+                        <li><a href="project-4.html" class="underline">Project 4</a></li>
+                        <li><a href="project-5.html" class="underline">Project 5</a></li>
+                        <li><a href="project-6.html" class="underline">Project 6</a></li>
+                    </ul>
+                </noscript>
             </main>
 
-            <aside class="flex flex-col gap-4 border rounded-lg p-4">
-                <img src="images/Images/Images/placeholder.png" alt="Voorbeeldafbeelding" width="1200" height="800" class="w-full h-40 object-cover rounded-lg">
-                <h2 class="text-xl font-bold">Nog in te vullen</h2>
-                <p>Nog in te vullen</p>
+            <aside class="flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
+                <h2 class="text-xl font-bold">Over mijn projecten</h2>
+                <p>Hier vind je de projecten die ik maak tijdens mijn opleiding systeem- en netwerkbeheer. Nieuwe projecten komen er geregeld bij.</p>
+                <div class="flex">
+                    <a href="contact.html" class="border rounded-lg px-4 py-2 font-bold hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Contacteer mij</a>
+                </div>
             </aside>
         </div>
 
-        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
-            <p>&copy; 2026 Ilias Amine</p>
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm dark:border-gray-700">
+            <p><small>&copy; <span data-jaar>2026</span> Ilias Amine</small></p>
+            <p>AP Hogeschool</p>
             <p>ilias.amine@student.ap.be</p>
         </footer>
 
     </div>
 
     <template id="sjabloon">
-        <article class="flex flex-col gap-2 border rounded-lg p-3">
-            <img data-veld="afbeelding" src="images/Images/Images/placeholder.png" alt="" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
-            <h2 class="font-bold"><a data-veld="link" href="#" class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></a></h2>
+        <article class="flex flex-col gap-2 border rounded-lg p-3 dark:border-gray-700">
+            <img data-veld="afbeelding" src="images/placeholder.png" alt="" width="1200" height="800" loading="lazy" class="w-full h-28 object-cover rounded-lg">
+            <h2 class="font-bold"><a data-veld="link" href="#" class="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"></a></h2>
             <p data-veld="samenvatting" class="text-sm"></p>
         </article>
     </template>

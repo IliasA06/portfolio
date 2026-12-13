@@ -3,74 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project 1 | Ilias Amine</title>
-    <meta name="description" content="Project 1 van Ilias Amine. De nieuwste projecten komen weldra online.">
+    <title>WebWiz: gestructureerde bekabeling | Ilias Amine</title>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Een gestructureerd bekabeld netwerk voor de nieuwe kantoren van WebWiz, met een rack, patchpanelen, een aankooplijst en een patch plan.">
+    <link rel="canonical" href="https://ilias-amine.netlify.app/project-1.html">
+    <meta property="og:title" content="WebWiz: gestructureerde bekabeling | Ilias Amine">
+    <meta property="og:description" content="Een gestructureerd bekabeld netwerk voor de nieuwe kantoren van WebWiz, met een rack, patchpanelen, een aankooplijst en een patch plan.">
+    <meta property="og:url" content="https://ilias-amine.netlify.app/project-1.html">
+    <meta property="og:image" content="https://ilias-amine.netlify.app/images/og-afbeelding.jpg">
+    <meta property="og:type" content="website">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "WebWiz: gestructureerde bekabeling",
+        "description": "Een gestructureerd bekabeld netwerk voor de nieuwe kantoren van WebWiz, met een rack, patchpanelen, een aankooplijst en een patch plan.",
+        "url": "https://ilias-amine.netlify.app/project-1.html",
+        "author": {
+            "@type": "Person",
+            "name": "Ilias Amine"
+        }
+    }
+    </script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
+    <script defer src="js/script.js"></script>
 </head>
-<body>
+<body class="bg-gray-300 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
     <a href="#inhoud"
        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
         Ga naar de inhoud
     </a>
 
-    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4 min-h-screen">
 
-        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4">
-            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                <img src="images/Images/Images/logo.png" alt="Logo van Ilias Amine" width="400" height="400" class="size-10">
+        <header class="flex flex-wrap items-center justify-between gap-4 border rounded-lg p-4 dark:border-gray-700">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg text-xl font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <img src="images/logo.svg" alt="Logo van Ilias Amine" width="64" height="64" class="size-10 rounded dark:bg-white">
                 Ilias Amine
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
-            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto">
-                <ul class="flex flex-col md:flex-row gap-1">
-                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
+            <label for="menu-knop" class="md:hidden border rounded-lg px-3 py-2 cursor-pointer dark:border-gray-700 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-blue-700">Menu</label>
+            <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto md:flex-1">
+                <ul class="flex flex-col md:flex-row md:items-center md:justify-end gap-1">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Home</a></li>
                     <li class="group relative">
-                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
-                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 group-hover:block group-focus-within:block">
-                            <li><a href="project-1.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
-                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
-                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
-                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
-                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
-                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
+                        <a href="portfolio.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-40 border rounded-lg bg-white p-2 dark:border-gray-700 dark:bg-gray-900 group-hover:block group-focus-within:block">
+                            <li><a href="project-1.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-blue-100 font-semibold text-blue-800 dark:bg-blue-900 dark:text-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 1</a></li>
+                            <li><a href="project-2.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 2</a></li>
+                            <li><a href="project-3.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 3</a></li>
+                            <li><a href="project-4.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 4</a></li>
+                            <li><a href="project-5.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 5</a></li>
+                            <li><a href="project-6.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Project 6</a></li>
                         </ul>
                     </li>
-                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
+                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 p-2 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <svg aria-hidden="true" class="size-6 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+                <svg aria-hidden="true" class="hidden size-6 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3"/></svg>
+                <span class="sr-only">Wissel tussen licht en donker</span>
+            </button>
         </header>
 
-        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
-            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4">
-                <h1 class="text-3xl md:text-4xl font-bold">Project 1</h1>
-                <img src="images/Images/Images/placeholder.png" alt="Voorbeeldafbeelding van het project" width="1200" height="800" class="w-full h-64 object-cover rounded-lg">
-                <p class="max-w-2xl">De nieuwste projecten komen weldra online.</p>
-                <p class="max-w-2xl">Nog in te vullen</p>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    <img src="images/Images/Images/placeholder.png" alt="Eerste detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
-                    <img src="images/Images/Images/placeholder.png" alt="Tweede detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
-                    <img src="images/Images/Images/placeholder.png" alt="Derde detailfoto van het project" width="1200" height="800" class="w-full h-28 object-cover rounded-lg">
-                </div>
+        <div class="flex-1 grid grid-cols-1 gap-4 md:grid-cols-3 md:items-start">
+            <main id="inhoud" class="md:col-span-2 flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
+                <h1 class="text-3xl md:text-4xl font-bold">WebWiz: gestructureerde bekabeling</h1>
+                <p class="max-w-2xl leading-relaxed">Voor het vak Datacom &amp; Netwerken ontwierpen we in duo het netwerk voor de nieuwe kantoren van de firma WebWiz. Het eerste voorstel hield geen rekening met gestructureerd bekabelen. Wij maakten een nieuw ontwerp dat wel aan alle eisen voldoet.</p>
+
+                <section aria-labelledby="slideshow-titel">
+                    <h2 id="slideshow-titel" class="text-xl font-bold">Het project in beeld</h2>
+
+                    <div tabindex="0" role="region" aria-label="Documenten van het WebWiz-project"
+                        class="mt-4 flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border border-gray-300 dark:border-gray-700 motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="images/project-1-rack-layout.webp" alt="Tabel met de inrichting van het rack van 27U: patchpanelen, vier switchen, een router en twee servers, met de verbindingen tussen de toestellen"
+                                width="1536" height="864" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 1 van 3: de rack layout, die ik zelf maakte</figcaption>
+                        </figure>
+
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="images/project-1-aankooplijst.webp" alt="Aankooplijst met twaalf producten, zoals switchen, patchpanelen, een serverkast en kabels, met prijzen en een totaal van 5.018,29 euro"
+                                width="1536" height="864" loading="lazy" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 2 van 3: de aankooplijst, die ik zelf maakte</figcaption>
+                        </figure>
+
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="images/project-1-patch-plan.webp" alt="Tabel van het patch plan die toont welke poort van een patchpaneel met welke switchpoort verbonden is"
+                                width="1536" height="864" loading="lazy" class="aspect-video w-full object-cover">
+                            <figcaption class="p-3 text-sm text-gray-700 dark:text-gray-300">Dia 3 van 3: een deel van het patch plan, gemaakt door Ricky Van Hecke</figcaption>
+                        </figure>
+                    </div>
+
+                    <nav aria-label="Kies een afbeelding" class="mt-3 flex justify-center gap-2">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>1</a>
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>2</a>
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>3</a>
+                    </nav>
+                </section>
+
+                <h2 class="text-xl font-bold">De opdracht</h2>
+                <p class="max-w-2xl leading-relaxed">WebWiz verhuist naar de vierde verdieping van een kantoorgebouw. Het netwerk moest dit allemaal aankunnen:</p>
+                <ul class="max-w-2xl list-disc pl-6 leading-relaxed">
+                    <li>24 werkplekken, elk met een netwerktelefoon (VoIP)</li>
+                    <li>20 desktops en 10 laptops, die allemaal draadloos werken</li>
+                    <li>6 multifunctionele printers, verspreid over de verdieping</li>
+                    <li>2 servers waar alleen bevoegde mensen bij mogen</li>
+                </ul>
+
+                <h2 class="text-xl font-bold">Wat we opleverden</h2>
+                <ul class="max-w-2xl list-disc pl-6 leading-relaxed">
+                    <li>een aankooplijst met prijzen en links naar de datasheets</li>
+                    <li>een bekabelingsplan in Packet Tracer</li>
+                    <li>een rack layout met de plaats van elk toestel en de verbindingen</li>
+                    <li>een patch plan in Excel</li>
+                </ul>
+
+                <h2 class="text-xl font-bold">Wat ik leerde</h2>
+                <p class="max-w-2xl leading-relaxed">Ik leerde waarom gestructureerd bekabelen zo belangrijk is. Met patchpanelen, een afgesloten rack en extra aansluitpunten kan je later snel een werkplek of printer bijplaatsen, zonder nieuwe kabels te trekken. Ik leerde ook rekening houden met afstanden, met het aantal U in een rack en met een duidelijk patch plan, zodat je bij een probleem meteen weet welke kabel waar zit.</p>
             </main>
 
-            <aside class="flex flex-col gap-4 border rounded-lg p-4">
-                <img src="images/Images/Images/placeholder.png" alt="Voorbeeldafbeelding bij de projectinfo" width="1200" height="800" class="w-full h-40 object-cover rounded-lg">
+            <aside class="flex flex-col gap-4 border rounded-lg p-4 dark:border-gray-700">
                 <h2 class="text-xl font-bold">Projectinfo</h2>
-                <p class="flex justify-between gap-4"><span class="font-bold">Datum</span> <span>Nog in te vullen</span></p>
-                <p class="flex justify-between gap-4"><span class="font-bold">Vak</span> <span>Nog in te vullen</span></p>
-                <p class="flex justify-between gap-4"><span class="font-bold">Tools</span> <span>Nog in te vullen</span></p>
-                <p class="flex justify-between gap-4"><span class="font-bold">Duur</span> <span>Nog in te vullen</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Datum</span> <span>November 2026</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Vak</span> <span>Datacom &amp; Netwerken</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Tools</span> <span>Packet Tracer, Excel</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Duur</span> <span>2 weken</span></p>
+                <p class="flex justify-between gap-4"><span class="font-bold">Team</span> <span>Duo met Ricky Van Hecke</span></p>
                 <div class="flex">
-                    <a href="portfolio.html" class="border rounded-lg px-4 py-2 font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Terug naar portfolio</a>
+                    <a href="portfolio.html" class="border rounded-lg px-4 py-2 font-bold hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Terug naar portfolio</a>
                 </div>
             </aside>
         </div>
 
-        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm">
-            <p>&copy; 2026 Ilias Amine</p>
+        <footer class="flex flex-col gap-2 sm:flex-row sm:justify-between border rounded-lg p-4 text-sm dark:border-gray-700">
+            <p><small>&copy; <span data-jaar>2026</span> Ilias Amine</small></p>
+            <p>AP Hogeschool</p>
             <p>ilias.amine@student.ap.be</p>
         </footer>
 

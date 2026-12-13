@@ -1,44 +1,44 @@
 [
     {
-        "titel": "Project 1",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "titel": "WebWiz: gestructureerde bekabeling",
+        "samenvatting": "Een netwerk met rack, patchpanelen en patch plan voor de nieuwe kantoren van WebWiz.",
+        "afbeelding": "images/project-1-rack-layout.webp",
+        "alt": "Tabel met de inrichting van het rack van het WebWiz-netwerk",
         "link": "project-1.html"
     },
     {
         "titel": "Project 2",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "samenvatting": "Dit project komt weldra online.",
+        "afbeelding": "images/binnenkort.webp",
+        "alt": "Afbeelding met de tekst: komt weldra online",
         "link": "project-2.html"
     },
     {
         "titel": "Project 3",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "samenvatting": "Dit project komt weldra online.",
+        "afbeelding": "images/binnenkort.webp",
+        "alt": "Afbeelding met de tekst: komt weldra online",
         "link": "project-3.html"
     },
     {
         "titel": "Project 4",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "samenvatting": "Dit project komt weldra online.",
+        "afbeelding": "images/binnenkort.webp",
+        "alt": "Afbeelding met de tekst: komt weldra online",
         "link": "project-4.html"
     },
     {
         "titel": "Project 5",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "samenvatting": "Dit project komt weldra online.",
+        "afbeelding": "images/binnenkort.webp",
+        "alt": "Afbeelding met de tekst: komt weldra online",
         "link": "project-5.html"
     },
     {
         "titel": "Project 6",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/Images/Images/placeholder.png",
-        "alt": "Een serverruimte met rijen serverkasten in blauw licht",
+        "samenvatting": "Dit project komt weldra online.",
+        "afbeelding": "images/binnenkort.webp",
+        "alt": "Afbeelding met de tekst: komt weldra online",
         "link": "project-6.html"
     }
 ]
